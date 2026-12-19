@@ -1,26 +1,21 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CueDeck İndir — Akıllı Android/Google TV Kumandası & İzleme Planlayıcı</title>
+    <title>CueDeck Download — Honest Universal Smart TV Remote &amp; Watch Planner</title>
     <meta name="description"
-        content="Google TV G10 dokunsal kumanda, zamanlanmış izleme planlayıcı ve tek dokunuşla YouTube Playlist ışınlayıcı. iOS ve Android için hemen indirin!">
+        content="One universal remote for Samsung, LG, Vizio, Roku, Fire TV, Philips Titan OS, Hisense VIDAA, Sony, Panasonic, Vestel/Arçelik &amp; Google TV. Soundbar routing, Wake-on-LAN &amp; Watch Planner.">
 
-    <!-- WhatsApp / Telegram / OpenGraph Rich Preview Card -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="CueDeck — Akıllı TV Kumandası & Zamanlanmış İzleme Planlayıcı">
+    <meta property="og:title" content="CueDeck — Universal Smart TV Remote &amp; Watch Planner">
     <meta property="og:description"
-        content="Planladığınız saatte bildirim alın, tek dokunuşla televizyonunuzda YouTube Playlist, Netflix veya canlı yayını başlatın! (v1.9.1+13)">
+        content="No weekly subscription traps. Control 15+ Smart TV protocols, route soundbar volume, cast media, and schedule your Watch Queue. (v2.4.0)">
     <meta property="og:url" content="https://mehmetfethioglu.github.io/cuedeck-indir/indir.html">
-    <meta property="og:image" content="https://mehmetfethioglu.github.io/cuedeck-indir/icon.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="theme-color" content="#141824">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         :root {
             --bg: #141824;
@@ -31,15 +26,9 @@
             --text-main: #F1F5F9;
             --text-muted: #94A3B8;
         }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
+        * { box-sizing: border-box; margin: 0; padding: 0; }
         body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
             background: radial-gradient(circle at top, #1E2638 0%, var(--bg) 70%);
             color: var(--text-main);
             min-height: 100vh;
@@ -48,22 +37,46 @@
             justify-content: center;
             padding: 24px;
         }
-
         .portal-card {
-            max-width: 500px;
+            max-width: 520px;
             width: 100%;
             background: var(--card-bg);
             border: 1px solid var(--card-border);
             border-radius: 24px;
-            padding: 36px 28px;
+            padding: 32px 28px;
             text-align: center;
             box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
         }
-
+        .top-row {
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: 10px;
+        }
+        .lang-switch {
+            display: inline-flex;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--card-border);
+            border-radius: 24px;
+            padding: 3px;
+        }
+        .lang-btn {
+            background: none;
+            border: none;
+            color: var(--text-muted);
+            padding: 5px 12px;
+            border-radius: 18px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+        .lang-btn.active {
+            background: var(--primary);
+            color: #141824;
+        }
         .app-icon {
             width: 76px;
             height: 76px;
-            margin: 0 auto 18px;
+            margin: 0 auto 16px;
             background: linear-gradient(135deg, var(--primary), #B88E42);
             border-radius: 20px;
             display: flex;
@@ -74,7 +87,6 @@
             color: #141824;
             box-shadow: 0 8px 25px rgba(230, 193, 122, 0.25);
         }
-
         .version-pill {
             display: inline-block;
             background: rgba(110, 231, 183, 0.12);
@@ -86,132 +98,140 @@
             font-weight: 700;
             margin-bottom: 12px;
         }
-
-        h1 {
-            font-size: 26px;
-            font-weight: 800;
-            margin-bottom: 10px;
-            letter-spacing: -0.5px;
-        }
-
-        p.subtitle {
-            color: var(--text-muted);
-            font-size: 14.5px;
-            line-height: 1.6;
-            margin-bottom: 26px;
-        }
-
-        .btn-stack {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-        }
-
+        h1 { font-size: 28px; font-weight: 800; margin-bottom: 10px; letter-spacing: -0.5px; }
+        p.subtitle { color: var(--text-muted); font-size: 14.5px; line-height: 1.6; margin-bottom: 24px; }
+        .btn-stack { display: flex; flex-direction: column; gap: 12px; }
         .store-btn {
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 12px;
-            padding: 15px 20px;
+            gap: 10px;
+            padding: 14px 20px;
             border-radius: 14px;
             text-decoration: none;
             font-weight: 700;
             font-size: 15px;
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
             border: 1px solid var(--card-border);
         }
-
-        .store-btn:hover {
-            transform: translateY(-2px);
-        }
-
         .store-btn.primary-highlight {
             background: var(--primary);
             color: #141824;
             border-color: var(--primary);
             box-shadow: 0 6px 20px rgba(230, 193, 122, 0.28);
         }
-
         .store-btn.secondary {
             background: rgba(255, 255, 255, 0.04);
             color: var(--text-main);
         }
-
-        .device-hint {
-            margin-top: 18px;
-            font-size: 12.5px;
-            color: var(--accent-mint);
-            font-weight: 600;
-        }
-
+        .device-hint { margin-top: 16px; font-size: 12.5px; color: var(--accent-mint); font-weight: 600; }
         .footer-links {
-            margin-top: 26px;
+            margin-top: 24px;
             padding-top: 18px;
             border-top: 1px solid var(--card-border);
             display: flex;
+            flex-wrap: wrap;
             justify-content: center;
-            gap: 18px;
+            gap: 16px;
             font-size: 13px;
         }
-
-        .footer-links a {
-            color: var(--text-muted);
-            text-decoration: none;
-        }
-
-        .footer-links a:hover {
-            color: var(--primary);
-        }
+        .footer-links a { color: var(--text-muted); text-decoration: none; }
+        .footer-links a:hover { color: var(--primary); }
     </style>
 </head>
 
 <body>
     <div class="portal-card">
+        <div class="top-row">
+            <div class="lang-switch" role="group" aria-label="Language">
+                <button id="btn-lang-en" class="lang-btn active" type="button" onclick="setPortalLang('en')">EN</button>
+                <button id="btn-lang-tr" class="lang-btn" type="button" onclick="setPortalLang('tr')">TR</button>
+            </div>
+        </div>
         <div class="app-icon">CD</div>
-        <span class="version-pill">v1.9.1 (Build 13) &bull; Soft Slate Edition</span>
+        <span class="version-pill">v2.4.0 (Build 32) &bull; Global Edition</span>
         <h1>CueDeck</h1>
-        <p class="subtitle">
-            Google TV G10 referans kumanda, Port 6466 PIN &amp; Port 5555 ADB Turbo köprüsü ve zamanlanmış YouTube
-            Playlist / yayın başlatıcı.
+        <p id="portal-subtitle" class="subtitle">
+            The honest universal Smart TV remote &amp; Watch Queue. Control 15+ TV protocols, wake closed TVs, route soundbar volume, cast media via DLNA, and beam YouTube links in one tap.
         </p>
 
         <div class="btn-stack">
             <a id="btn-play" href="https://play.google.com/store/apps/details?id=com.akarworks.cuedeck"
                 class="store-btn primary-highlight">
-                🤖 Google Play Store'dan İndir
-            </a>
-            <a id="btn-apk" href="https://github.com/theakar/cuedeck/releases/latest" class="store-btn secondary">
-                📦 Doğrudan Android APK İndir (v1.9.1+13)
+                Get it on Google Play
             </a>
             <a id="btn-ios" href="https://apps.apple.com/app/cuedeck" class="store-btn secondary">
-                🍎 App Store / TestFlight (iOS)
+                Download on App Store / TestFlight
+            </a>
+            <a id="btn-remotes" href="remotes/index.html" class="store-btn secondary">
+                TV Brand Compatibility Guides
             </a>
         </div>
 
         <div id="device-detected" class="device-hint"></div>
 
         <div class="footer-links">
-            <a href="index.html">Gizlilik Politikası</a>
-            <a href="support.html">Destek &amp; SSS</a>
+            <a id="link-privacy" href="index.html">Privacy Policy</a>
+            <a id="link-support" href="support.html">Support &amp; FAQ</a>
+            <a id="link-llms" href="llms.txt">llms.txt</a>
         </div>
     </div>
 
     <script>
         (function () {
-            const ua = navigator.userAgent || navigator.vendor || window.opera;
-            const btnPlay = document.getElementById('btn-play');
-            const btnIos = document.getElementById('btn-ios');
-            const hint = document.getElementById('device-detected');
+            const copy = {
+                en: {
+                    subtitle: "The honest universal Smart TV remote & Watch Queue. Control 15+ TV protocols, wake closed TVs, route soundbar volume, cast media via DLNA, and beam YouTube links in one tap.",
+                    play: "Get it on Google Play",
+                    ios: "Download on App Store / TestFlight",
+                    remotes: "TV Brand Compatibility Guides",
+                    privacy: "Privacy Policy",
+                    support: "Support & FAQ",
+                    iosHint: "Apple (iOS / macOS) detected — App Store / TestFlight recommended.",
+                    androidHint: "Android device detected — Google Play recommended."
+                },
+                tr: {
+                    subtitle: "Haftalık abonelik tuzağı olmayan evrensel Smart TV kumandası ve İzleme Planlayıcı. 15+ TV protokolü, Wake-on-LAN, soundbar ses yönlendirme, DLNA yayın ve tek dokunuşla YouTube ışınlama.",
+                    play: "Google Play Store'dan İndir",
+                    ios: "App Store / TestFlight (iOS)",
+                    remotes: "TV Marka Uyumluluk Rehberleri",
+                    privacy: "Gizlilik Politikası",
+                    support: "Destek & SSS",
+                    iosHint: "Apple (iOS / macOS) algılandı — App Store / TestFlight öneriliyor.",
+                    androidHint: "Android cihaz algılandı — Google Play öneriliyor."
+                }
+            };
 
-            if (/iPad|iPhone|iPod|Macintosh/.test(ua) && !window.MSStream) {
-                btnIos.classList.remove('secondary');
-                btnIos.classList.add('primary-highlight');
-                btnPlay.classList.remove('primary-highlight');
-                btnPlay.classList.add('secondary');
-                hint.textContent = "✓ Apple (iOS / macOS) cihazınız algılandı — App Store / TestFlight öneriliyor.";
-            } else if (/android/i.test(ua)) {
-                hint.textContent = "✓ Android cihazınız algılandı — Google Play veya doğrudan APK ile kurabilirsiniz.";
+            const ua = navigator.userAgent || navigator.vendor || window.opera || "";
+            const isApple = /iPad|iPhone|iPod|Macintosh/.test(ua) && !window.MSStream;
+            const isAndroid = /android/i.test(ua);
+            const btnPlay = document.getElementById("btn-play");
+            const btnIos = document.getElementById("btn-ios");
+
+            if (isApple) {
+                btnIos.classList.remove("secondary");
+                btnIos.classList.add("primary-highlight");
+                btnPlay.classList.remove("primary-highlight");
+                btnPlay.classList.add("secondary");
             }
+
+            window.setPortalLang = function (lang) {
+                const active = lang === "tr" ? "tr" : "en";
+                document.documentElement.lang = active;
+                document.getElementById("btn-lang-en").classList.toggle("active", active === "en");
+                document.getElementById("btn-lang-tr").classList.toggle("active", active === "tr");
+                const t = copy[active];
+                document.getElementById("portal-subtitle").textContent = t.subtitle;
+                btnPlay.textContent = t.play;
+                btnIos.textContent = t.ios;
+                document.getElementById("btn-remotes").textContent = t.remotes;
+                document.getElementById("link-privacy").textContent = t.privacy;
+                document.getElementById("link-support").textContent = t.support;
+                const hint = document.getElementById("device-detected");
+                hint.textContent = isApple ? t.iosHint : (isAndroid ? t.androidHint : "");
+            };
+
+            const browserLang = (navigator.language || "en").toLowerCase();
+            window.setPortalLang(browserLang.startsWith("tr") ? "tr" : "en");
         })();
     </script>
 </body>

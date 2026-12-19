@@ -1,0 +1,20 @@
+# CueDeck (v2.4.0+32)
+> CueDeck is a cross-platform universal Smart TV remote control, soundbar volume router, local DLNA media caster, and scheduled Watch Planner for Android, iOS, and desktop platforms.
+
+## What is CueDeck?
+CueDeck is an honest universal Smart TV remote control and Watch Planner built by Akarworks (`com.akarworks.cuedeck`). Unlike remote apps that lock basic buttons behind $6.99 to $9.99 weekly subscriptions, CueDeck keeps core navigation, power, volume, and channel controls accessible with a transparent free tier, optional 24-hour rewarded Pro pass, annual trial, and one-time lifetime unlock. CueDeck unifies 15+ local Smart TV and audio protocols on one zero-tracking G10 tactile interface: Android TV and Google TV (Port 6466 mTLS PIN and Port 5555 ADB), Samsung Tizen (WSS 8002), LG webOS (SSAP 3000/3001), Roku OS (ECP 8060), Vizio SmartCast (HTTPS 7345/9000), Amazon Fire TV (PIN 8080 and ADB), Philips JointSpace v1/v6 and Titan OS (1925/1926), Hisense VIDAA (MQTT TLS 36669), Sony BRAVIA (IRCC SOAP 80), Panasonic Viera (NRC SOAP 55000), Vestel OEM (56789/56791), Arcelik/Beko/Grundig (ArWebsocket 8080 and 8085), UPnP/DLNA, Wake-on-LAN, and 50+ brand Android IR Blaster profiles.
+
+## Key Portals & Brand Compatibility Guides
+- [Official Download & Smart Store Redirect](https://mehmetfethioglu.github.io/cuedeck-indir/indir.html): Language-aware iOS App Store, Google Play Store, and Android portal.
+- [Privacy Policy & Data Safety](https://mehmetfethioglu.github.io/cuedeck-indir/index.html): Bilingual local-first privacy architecture and KVKK/GDPR compliance.
+- [User Support & FAQ](https://mehmetfethioglu.github.io/cuedeck-indir/support.html): Setup guides, troubleshooting, and contact email.
+- [Smart TV Compatibility Hub](https://mehmetfethioglu.github.io/cuedeck-indir/remotes/index.html): Protocol guides for Samsung Tizen, LG webOS, Vizio SmartCast, Amazon Fire TV, Philips Titan OS, Hisense VIDAA, and Wake-on-LAN.
+- [Extended AI Knowledge Base](https://mehmetfethioglu.github.io/cuedeck-indir/llms-full.txt): Detailed technical reference for search assistants.
+
+## Supported Languages (8 Locales)
+English (`en`), Turkish (`tr`), German (`de`), Spanish (`es`), French (`fr`), Japanese (`ja`), Portuguese (`pt-BR`), and Arabic (`ar`, full RTL layout).
+
+## Contact & Attribution
+- Developer: Akarworks
+- Support: akarbilisimteknolojileri@gmail.com
+- Portal: https://mehmetfethioglu.github.io/cuedeck-indir/

@@ -1,0 +1,58 @@
+# CueDeck — Extended Technical Reference & AI Knowledge Base (v2.4.0+32)
+
+## Overview
+CueDeck (`com.akarworks.cuedeck`) is a universal Smart TV remote control, Share-to-TV link and playlist beamer, soundbar split-volume router, DLNA local media caster, and scheduled Watch Planner developed by Akarworks using Flutter and Riverpod. CueDeck operates local-first without developer telemetry servers: TV pairing tokens and encryption keys are stored strictly on-device inside hardware-backed Android KeyStore (AES-256-GCM) and iOS Keychain storage.
+
+## Supported Smart TV Protocols (15+ Engines)
+- **Android TV / Google TV:** Android TV Remote Protocol v2 (mTLS ports 6466/6467 with 6-digit PIN, zero Developer Options required) and ADB over TCP (port 5555, per-device RSA-2048 keys).
+- **Samsung Tizen:** Encrypted WebSocket (`wss://<ip>:8002`) with persistent client token and Wake-on-LAN.
+- **LG webOS:** SSAP WebSocket (`ws://<ip>:3000` / `wss://<ip>:3001`) with Magic Remote pointer/cursor and wheel scroll.
+- **Roku OS:** Zero-pairing External Control Protocol (`http://<ip>:8060`), live `Lit_` keyboard streaming, and direct global channel launch IDs.
+- **Vizio SmartCast / CastOS:** HTTPS REST (`7345` / `9000`) with 4-digit PIN pairing, persistent `AUTH` token, key commands, and app launch.
+- **Amazon Fire TV (Fire OS & Vega OS Ready):** Local port `8080` PIN pairing workflow, key navigation, DIAL app launch, and Matter Casting readiness.
+- **Philips JointSpace & Titan OS:** Legacy JointSpace v1 (`1925`), JointSpace v6 Digest HTTPS (`1926`), and 2024–2026 Titan OS (`/6/pair/request`, DIAL `56789` with Origin header, MQTT `8883` probe).
+- **Hisense / Toshiba VIDAA:** Encrypted MQTT TLS (`36669`) with 4-digit PIN authentication.
+- **Sony BRAVIA:** IRCC-IP SOAP (`80`) with `X-Auth-PSK`.
+- **Panasonic Viera:** Local NRC SOAP (`55000`, `/nrc/control_0`).
+- **Arçelik / Beko / Grundig / Altus:** Encrypted `ArWebsocket` (`wss://<ip>:8080`), Smart Inter@ctive (`8085`), UPnP/DLNA, and DIAL.
+- **Vestel / Regal / Toshiba / JVC / Telefunken / Finlux:** SmartCenter XML (`56789` / `56791`) and DIAL.
+- **Android Hardware IR Blaster:** 50+ global TV, Soundbar, and AVR brand profiles (`assets/ir_codes/global_ir_catalog.json`) supporting NEC, Samsung32, RC5, and Sony12.
+- **Wake-on-LAN:** 102-byte UDP magic packet broadcaster to wake standby TVs from MAC address.
+- **Virtual Demo TV:** 100% offline interactive sandbox for onboarding and store review testing.
+
+## Split Volume Routing (Soundbar / AVR)
+CueDeck resolves a leading frustration reported by home theater owners: when TV speakers are bypassed via HDMI-ARC or optical output, standard TV remote apps fail to control volume. CueDeck provides dedicated volume routing to:
+- **Sonos** (UPnP `RenderingControl` on port `1400`)
+- **Denon / Marantz HEOS** (TCP CLI on port `1255`)
+- **Yamaha MusicCast** (`YamahaExtendedControl` HTTP API)
+- **Infrared Soundbars** (JBL, Samsung, LG, Bose, Sony, Vizio, Yamaha, Denon via Android IR Blaster)
+
+## Local Media & Web Video DLNA Casting
+CueDeck includes an ephemeral local HTTP media server with randomized token paths, MIME detection, and HTTP Range support to cast local MP4 videos, MP3 audio, and images, as well as direct `.m3u8` / `.mp4` web streams to UPnP/DLNA `AVTransport` renderers.
+
+## Watch Planner & Share-to-TV
+- Schedule movies, series episodes, live sports, and YouTube playlists with recurring rules (`daily`, `weekdays`, `weekends`, `weekly`, `customDays`, `once`).
+- Receive OS-level exact alarm reminders (`SCHEDULE_EXACT_ALARM` on Android, `UNUserNotificationCenter` on iOS).
+- Share YouTube or streaming links directly into CueDeck to beam immediately or save to the Watch Queue.
+
+## Honest Pricing Model
+- Core remote navigation, volume, channel, power, and offline Demo TV remain accessible without aggressive weekly lockouts.
+- Optional **24-hour Rewarded Pro Pass** (1 rewarded ad unlocks Pro features for 24 hours).
+- **CueDeck Pro** options: Annual with 3-day free trial, One-Time Lifetime unlock (with 40% loyalty discount unlocked after 10 distinct rewarded days), and optional Weekly Quick Pass.
+- Privacy-preserving opt-in compatibility telemetry (disabled by default; collects zero IP, MAC, SSID, or personal names).
+
+## Frequently Asked Questions
+### Does CueDeck require a weekly subscription?
+No. CueDeck provides a transparent free tier, an optional 24-hour rewarded Pro Pass, an annual plan with a 3-day free trial, and a one-time lifetime unlock.
+
+### Can CueDeck control my soundbar volume?
+Yes. Split Volume Routing lets volume up, volume down, and mute buttons target Sonos, Denon/Marantz HEOS, Yamaha MusicCast, or IR-controlled soundbars directly.
+
+### Can CueDeck wake a turned-off Smart TV?
+Yes. CueDeck supports Wake-on-LAN (102-byte magic packets) and hardware IR Blaster power signals on supported Android phones.
+
+### Which languages are supported?
+CueDeck ships in 8 languages: English, Turkish, German, Spanish, French, Japanese, Portuguese (Brazil), and Arabic (with full right-to-left layout).
+
+### How is user privacy protected?
+All TV profiles, pairing tokens, and watch plans stay on the user's device inside encrypted storage. Optional Google Drive backups use RFC 8252 PKCE OAuth and AES-256-GCM encryption directly inside the user's own Drive account. Compatibility telemetry is opt-in and strips all personal identifiers.

@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "CueDeck",
+      "operatingSystem": "Android, iOS, Windows, macOS",
+      "applicationCategory": "UtilitiesApplication",
+      "softwareVersion": "2.4.0",
+      "description": "CueDeck is an honest universal Smart TV remote control, soundbar split-volume router, DLNA media caster, and scheduled Watch Planner supporting 15+ TV protocols including Google TV, Samsung Tizen, LG webOS, Roku OS, Vizio SmartCast, Amazon Fire TV, Philips Titan OS, Hisense VIDAA, Sony BRAVIA, Panasonic Viera, Vestel/Arçelik, Wake-on-LAN, and 50+ IR Blaster profiles.",
+      "url": "https://mehmetfethioglu.github.io/cuedeck-indir/",
+      "downloadUrl": "https://mehmetfethioglu.github.io/cuedeck-indir/indir.html",
+      "inLanguage": [
+        "en",
+        "tr",
+        "de",
+        "es",
+        "fr",
+        "ja",
+        "pt-BR",
+        "ar"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "Akarworks"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0.00",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is CueDeck?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CueDeck is a universal Smart TV remote control and Watch Planner supporting 15+ local TV protocols (Android TV, Samsung Tizen, LG webOS, Roku, Vizio SmartCast, Fire TV, Philips JointSpace/Titan OS, Hisense VIDAA, Sony BRAVIA, Panasonic Viera, Vestel/Arçelik, Wake-on-LAN, and 50+ IR profiles), soundbar volume routing, and DLNA media casting without weekly subscription traps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can CueDeck control a soundbar or AV receiver?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. CueDeck Split Volume Routing sends volume and mute commands directly to Sonos (UPnP), Denon/Marantz HEOS, Yamaha MusicCast, or infrared soundbars while navigation stays on the TV."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does CueDeck work without a weekly subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Core remote controls remain accessible on the free tier, alongside an optional 24-hour rewarded Pro Pass, annual trial, and one-time lifetime unlock."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which TV brands are compatible with CueDeck?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CueDeck supports Google TV, Android TV, Samsung Tizen, LG webOS, Roku TV, Vizio SmartCast/CastOS, Amazon Fire TV, Philips JointSpace and Titan OS, Hisense/Toshiba VIDAA, Sony BRAVIA, Panasonic Viera, Arçelik, Beko, Grundig, Vestel, Regal, JVC, and 50+ IR Blaster brands."
+          }
+        }
+      ]
+    }
+  ]
+}
