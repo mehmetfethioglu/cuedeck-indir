@@ -104,6 +104,9 @@
         }
         .lang-switch {
             display: inline-flex;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            gap: 2px;
             background: rgba(255, 255, 255, 0.05);
             border: 1px solid var(--card-border);
             border-radius: 24px;
@@ -113,9 +116,9 @@
             background: none;
             border: none;
             color: var(--text-muted);
-            padding: 5px 12px;
+            padding: 4px 8px;
             border-radius: 18px;
-            font-size: 12px;
+            font-size: 11px;
             font-weight: 700;
             cursor: pointer;
         }
@@ -202,6 +205,12 @@
             <div class="lang-switch" role="group" aria-label="Language">
                 <button id="btn-lang-en" class="lang-btn active" type="button" onclick="setPortalLang('en')">EN</button>
                 <button id="btn-lang-tr" class="lang-btn" type="button" onclick="setPortalLang('tr')">TR</button>
+                <button id="btn-lang-de" class="lang-btn" type="button" onclick="setPortalLang('de')">DE</button>
+                <button id="btn-lang-es" class="lang-btn" type="button" onclick="setPortalLang('es')">ES</button>
+                <button id="btn-lang-fr" class="lang-btn" type="button" onclick="setPortalLang('fr')">FR</button>
+                <button id="btn-lang-ja" class="lang-btn" type="button" onclick="setPortalLang('ja')">JA</button>
+                <button id="btn-lang-pt" class="lang-btn" type="button" onclick="setPortalLang('pt')">PT</button>
+                <button id="btn-lang-ar" class="lang-btn" type="button" onclick="setPortalLang('ar')">AR</button>
             </div>
         </div>
         <img class="app-icon-img" src="assets/store/icon-192.webp" alt="CueDeck icon" width="76" height="76">
@@ -280,6 +289,84 @@
                     androidHint: "Android cihaz algılandı — Google Play öneriliyor.",
                     tp: ["15+ TV Protokolü", "Soundbar Ses", "Çevrimdışı Demo TV", "8 Dil & RTL"],
                     showcase: "Önizleme ve Ekran Görüntüleri"
+                },
+                de: {
+                    pill: "v2.4.0 • Globale Version • Startvorbereitung",
+                    subtitle: "Universelle Smart-TV-Fernbedienung & Merkliste mit kostenlosen Grundfunktionen, Offline-Demo-TV und transparenten Pro-Optionen (3,99 $/Woche, 24,99 $/Jahr mit 3 Tagen Test, 39,99 $ Lifetime, 23,99 $ Treue-Rabatt nach 10 Prämientagen). 15+ TV-Protokolle, Soundbar-Audio & DLNA.",
+                    play: "Bei Google Play laden",
+                    ios: "Im App Store / TestFlight laden",
+                    remotes: "TV-Marken-Kompatibilität",
+                    privacy: "Datenschutz",
+                    support: "Support & FAQ",
+                    iosHint: "Apple (iOS / iPadOS) erkannt — App Store / TestFlight empfohlen.",
+                    androidHint: "Android-Gerät erkannt — Google Play empfohlen.",
+                    tp: ["15+ TV-Protokolle", "Soundbar-Steuerung", "Offline-Demo-TV", "8 Sprachen & RTL"],
+                    showcase: "Vorschau & Screenshots"
+                },
+                es: {
+                    pill: "v2.4.0 • Edición Global • En preparación",
+                    subtitle: "Control remoto universal para Smart TV y agenda con funciones básicas gratis, Demo TV sin conexión y planes Pro transparentes ($3.99/sem, $24.99/año con 3 días de prueba, $39.99 vitalicio, $23.99 fidelidad 40%). Más de 15 protocolos TV, barras de sonido y DLNA.",
+                    play: "Disponible en Google Play",
+                    ios: "Descargar en App Store / TestFlight",
+                    remotes: "Guías de compatibilidad de TV",
+                    privacy: "Política de privacidad",
+                    support: "Soporte y preguntas",
+                    iosHint: "Dispositivo Apple (iOS / iPadOS) detectado — App Store / TestFlight recomendado.",
+                    androidHint: "Dispositivo Android detectado — Google Play recomendado.",
+                    tp: ["15+ protocolos TV", "Barra de sonido", "Demo TV offline", "8 idiomas y RTL"],
+                    showcase: "Vista previa y capturas"
+                },
+                fr: {
+                    pill: "v2.4.0 • Édition Mondiale • Préparation",
+                    subtitle: "Télécommande Smart TV universelle et agenda avec commandes essentielles gratuites, Démo TV hors ligne et offres Pro transparentes (3,99 $/sem., 24,99 $/an essai 3 j, 39,99 $ à vie, 23,99 $ fidélité -40 %). 15+ protocoles TV, barre de son et DLNA.",
+                    play: "Télécharger sur Google Play",
+                    ios: "App Store / TestFlight (iOS)",
+                    remotes: "Guides par marque TV",
+                    privacy: "Confidentialité",
+                    support: "Assistance et FAQ",
+                    iosHint: "Appareil Apple (iOS / iPadOS) détecté — App Store / TestFlight recommandé.",
+                    androidHint: "Appareil Android détecté — Google Play recommandé.",
+                    tp: ["15+ protocoles TV", "Barre de son", "Démo TV hors ligne", "8 langues et RTL"],
+                    showcase: "Aperçu et captures"
+                },
+                ja: {
+                    pill: "v2.4.0 • グローバル版 • 公開準備中",
+                    subtitle: "15以上のスマートTV方式・サウンドバー音量・DLNA配信対応のユニバーサルリモコン。基本操作とオフラインDemo TVは無料。透明なProプラン（週額$3.99、年額$24.99・3日間無料試用、買い切り$39.99、10日継続40%オフ$23.99）。",
+                    play: "Google Playで入手",
+                    ios: "App Store / TestFlight (iOS)",
+                    remotes: "テレビブランド対応ガイド",
+                    privacy: "プライバシーポリシー",
+                    support: "サポート・FAQ",
+                    iosHint: "Apple (iOS / iPadOS) を検出 — App Store / TestFlight を推奨。",
+                    androidHint: "Android を検出 — Google Play を推奨。",
+                    tp: ["15+ TV方式", "サウンドバー音量", "オフラインDemo TV", "8言語・RTL"],
+                    showcase: "プレビューとスクリーンショット"
+                },
+                pt: {
+                    pill: "v2.4.0 • Edição Global • Em preparação",
+                    subtitle: "Controle universal para Smart TV e agenda com funções básicas grátis, Demo TV offline e planos Pro transparentes ($3.99/sem, $24.99/ano com 3 dias de teste, $39.99 vitalício, $23.99 fidelidade 40%). 15+ protocolos TV, soundbar e DLNA.",
+                    play: "Disponível no Google Play",
+                    ios: "Baixar na App Store / TestFlight",
+                    remotes: "Guias de marcas de TV",
+                    privacy: "Privacidade",
+                    support: "Suporte e FAQ",
+                    iosHint: "Apple (iOS / iPadOS) detectado — App Store / TestFlight recomendado.",
+                    androidHint: "Android detectado — Google Play recomendado.",
+                    tp: ["15+ protocolos TV", "Controle soundbar", "Demo TV offline", "8 idiomas e RTL"],
+                    showcase: "Prévia e capturas"
+                },
+                ar: {
+                    pill: "v2.4.0 • النسخة العالمية • قيد التحضير للإطلاق",
+                    subtitle: "ريموت تلفاز ذكي شامل ومخطط مشاهدة مع تحكم أساسي مجاني ووضع تجريبي دون إنترنت وخطط Pro شفافة (3.99$/أسبوع، 24.99$/سنة مع تجربة 3 أيام، 39.99$ مدى الحياة، 23.99$ ولاء بخصم 40%). أكثر من 15 بروتوكولاً ومكبر صوت وDLNA.",
+                    play: "احصل عليه من Google Play",
+                    ios: "التنزيل عبر App Store / TestFlight",
+                    remotes: "أدلة توافق علامات التلفاز",
+                    privacy: "سياسة الخصوصية",
+                    support: "الدعم والأسئلة الشائعة",
+                    iosHint: "تم اكتشاف جهاز Apple (iOS / iPadOS) — يُوصى بـ App Store / TestFlight.",
+                    androidHint: "تم اكتشاف جهاز Android — يُوصى بـ Google Play.",
+                    tp: ["15+ بروتوكول تلفاز", "التحكم بالساندبار", "تلفاز تجريبي أوفلاين", "8 لغات وRTL"],
+                    showcase: "معاينة ولقطات شاشة"
                 }
             };
 
@@ -315,11 +402,15 @@
                 btnPlay.classList.add("secondary");
             }
 
+            const langs = ["en", "tr", "de", "es", "fr", "ja", "pt", "ar"];
             window.setPortalLang = function (lang) {
-                const active = lang === "tr" ? "tr" : "en";
+                const active = langs.indexOf(lang) !== -1 ? lang : "en";
                 document.documentElement.lang = active;
-                document.getElementById("btn-lang-en").classList.toggle("active", active === "en");
-                document.getElementById("btn-lang-tr").classList.toggle("active", active === "tr");
+                document.documentElement.dir = active === "ar" ? "rtl" : "ltr";
+                langs.forEach(function (code) {
+                    const btn = document.getElementById("btn-lang-" + code);
+                    if (btn) btn.classList.toggle("active", active === code);
+                });
                 const t = copy[active];
                 document.getElementById("version-pill").textContent = t.pill;
                 document.getElementById("portal-subtitle").textContent = t.subtitle;
@@ -338,8 +429,8 @@
                 if (sc) sc.textContent = t.showcase;
             };
 
-            const browserLang = (navigator.language || "en").toLowerCase();
-            window.setPortalLang(browserLang.startsWith("tr") ? "tr" : "en");
+            const browserLang = (navigator.language || "en").toLowerCase().slice(0, 2);
+            window.setPortalLang(langs.indexOf(browserLang) !== -1 ? browserLang : "en");
         })();
     </script>
 </body>
