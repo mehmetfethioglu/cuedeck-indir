@@ -185,6 +185,13 @@
         }
         .footer-links a { color: var(--text-muted); text-decoration: none; }
         .footer-links a:hover { color: var(--primary); }
+        .app-icon-img { width: 76px; height: 76px; border-radius: 20px; display: block; margin: 0 auto 16px; box-shadow: 0 8px 25px rgba(230, 193, 122, 0.25); }
+        .trust-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 0 0 18px; }
+        .trust-pill { padding: 4px 10px; border-radius: 999px; background: rgba(255, 255, 255, 0.05); border: 1px solid var(--card-border); color: var(--text-main); font-size: 11.5px; font-weight: 700; }
+        .showcase { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--card-border); }
+        .showcase-title { font-size: 12.5px; font-weight: 700; color: var(--text-muted); margin-bottom: 10px; }
+        .shot-row { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 4px; scroll-snap-type: x mandatory; }
+        .shot-row img { flex: 0 0 auto; width: 116px; height: 251px; object-fit: cover; border-radius: 14px; border: 1px solid var(--card-border); scroll-snap-align: center; background: #0f131d; }
     </style>
 </head>
 
@@ -196,12 +203,18 @@
                 <button id="btn-lang-tr" class="lang-btn" type="button" onclick="setPortalLang('tr')">TR</button>
             </div>
         </div>
-        <div class="app-icon">CD</div>
-        <span class="version-pill">v2.4.0 (Build 32) &bull; Global Edition</span>
+        <img class="app-icon-img" src="assets/store/icon-192.webp" alt="CueDeck icon" width="76" height="76">
+        <span id="version-pill" class="version-pill">v2.4.0 &bull; Global Edition &bull; Launch Preparation</span>
         <h1>CueDeck</h1>
         <p id="portal-subtitle" class="subtitle">
-            The honest universal Smart TV remote &amp; Watch Queue. Control 15+ TV protocols, wake closed TVs, route soundbar volume, cast media via DLNA, and beam YouTube links in one tap.
+            Universal Smart TV remote &amp; Watch Queue with free core controls, offline Demo TV, and transparent optional Pro plans ($3.99/wk, $24.99/yr w/ 3-day trial, $39.99 lifetime, $23.99 loyalty 40%). 15+ TV protocols, Wake-on-LAN, soundbar volume, and DLNA casting.
         </p>
+        <div class="trust-row" aria-label="Key capabilities">
+            <span id="tp-1" class="trust-pill">15+ TV Protocols</span>
+            <span id="tp-2" class="trust-pill">Soundbar Routing</span>
+            <span id="tp-3" class="trust-pill">Offline Demo TV</span>
+            <span id="tp-4" class="trust-pill">8 Languages &amp; RTL</span>
+        </div>
 
         <div class="btn-stack">
             <a id="btn-play" href="https://play.google.com/store/apps/details?id=com.akarworks.cuedeck"
@@ -218,6 +231,16 @@
 
         <div id="device-detected" class="device-hint"></div>
 
+        <div class="showcase">
+            <div id="showcase-title" class="showcase-title">App Screenshots</div>
+            <div class="shot-row">
+                <img src="assets/store/01_remote.webp" alt="CueDeck universal Smart TV remote interface" loading="lazy" width="116" height="251">
+                <img src="assets/store/02_touchpad.webp" alt="CueDeck touchpad cockpit control screen" loading="lazy" width="116" height="251">
+                <img src="assets/store/03_beam.webp" alt="CueDeck Share-to-TV beam screen" loading="lazy" width="116" height="251">
+                <img src="assets/store/04_planner.webp" alt="CueDeck Watch Planner and TV profiles" loading="lazy" width="116" height="251">
+            </div>
+        </div>
+
         <div class="footer-links">
             <a id="link-privacy" href="index.html">Privacy Policy</a>
             <a id="link-support" href="support.html">Support &amp; FAQ</a>
@@ -229,24 +252,30 @@
         (function () {
             const copy = {
                 en: {
-                    subtitle: "Universal Smart TV remote & Watch Queue with free core controls, offline Demo TV, and transparent optional Pro plans ($3.99/wk, $24.99/yr w/ 3-day trial, $39.99 lifetime). 15+ TV protocols, Wake-on-LAN, soundbar volume, and DLNA casting.",
+                    pill: "v2.4.0 • Global Edition • Launch Preparation",
+                    subtitle: "Universal Smart TV remote & Watch Queue with free core controls, offline Demo TV, and transparent optional Pro plans ($3.99/wk, $24.99/yr w/ 3-day trial, $39.99 lifetime, $23.99 loyalty 40%). 15+ TV protocols, Wake-on-LAN, soundbar volume, and DLNA casting.",
                     play: "Get it on Google Play",
                     ios: "Download on App Store / TestFlight",
                     remotes: "TV Brand Compatibility Guides",
                     privacy: "Privacy Policy",
                     support: "Support & FAQ",
                     iosHint: "Apple (iOS / macOS) detected — App Store / TestFlight recommended.",
-                    androidHint: "Android device detected — Google Play recommended."
+                    androidHint: "Android device detected — Google Play recommended.",
+                    tp: ["15+ TV Protocols", "Soundbar Routing", "Offline Demo TV", "8 Languages & RTL"],
+                    showcase: "App Screenshots"
                 },
                 tr: {
-                    subtitle: "Temel kumanda ve Demo TV ücretsiz; şeffaf isteğe bağlı Pro seçenekleriyle (Haftalık 49,99 ₺, Yıllık 249,99 ₺ / 3 gün deneme, Ömür Boyu 449,99 ₺). 15+ TV protokolü, Wake-on-LAN, soundbar ses yönlendirme ve DLNA yayın.",
+                    pill: "v2.4.0 • Küresel Sürüm • Yayın Hazırlığında",
+                    subtitle: "Temel kumanda ve Demo TV ücretsiz; şeffaf isteğe bağlı Pro seçenekleriyle (Haftalık 49,99 ₺, Yıllık 249,99 ₺ / 3 gün deneme, Ömür Boyu 449,99 ₺, 10 ödüllü gün sonrası %40 Sadakat 269,99 ₺). 15+ TV protokolü, Wake-on-LAN, soundbar ses yönlendirme ve DLNA yayın.",
                     play: "Google Play Store'dan İndir",
                     ios: "App Store / TestFlight (iOS)",
                     remotes: "TV Marka Uyumluluk Rehberleri",
                     privacy: "Gizlilik Politikası",
                     support: "Destek & SSS",
                     iosHint: "Apple (iOS / macOS) algılandı — App Store / TestFlight öneriliyor.",
-                    androidHint: "Android cihaz algılandı — Google Play öneriliyor."
+                    androidHint: "Android cihaz algılandı — Google Play öneriliyor.",
+                    tp: ["15+ TV Protokolü", "Soundbar Ses", "Çevrimdışı Demo TV", "8 Dil & RTL"],
+                    showcase: "Uygulama Ekran Görüntüleri"
                 }
             };
 
@@ -287,6 +316,7 @@
                 document.getElementById("btn-lang-en").classList.toggle("active", active === "en");
                 document.getElementById("btn-lang-tr").classList.toggle("active", active === "tr");
                 const t = copy[active];
+                document.getElementById("version-pill").textContent = t.pill;
                 document.getElementById("portal-subtitle").textContent = t.subtitle;
                 btnPlay.textContent = t.play;
                 btnIos.textContent = t.ios;
@@ -295,6 +325,12 @@
                 document.getElementById("link-support").textContent = t.support;
                 const hint = document.getElementById("device-detected");
                 hint.textContent = isApple ? t.iosHint : (isAndroid ? t.androidHint : "");
+                ["tp-1", "tp-2", "tp-3", "tp-4"].forEach(function (id, idx) {
+                    const el = document.getElementById(id);
+                    if (el) el.textContent = t.tp[idx];
+                });
+                const sc = document.getElementById("showcase-title");
+                if (sc) sc.textContent = t.showcase;
             };
 
             const browserLang = (navigator.language || "en").toLowerCase();
