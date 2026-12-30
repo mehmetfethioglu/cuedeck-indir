@@ -7,7 +7,7 @@
       "operatingSystem": "Android, iOS, Windows, macOS",
       "applicationCategory": "UtilitiesApplication",
       "softwareVersion": "2.4.0",
-      "description": "CueDeck is an honest universal Smart TV remote control, soundbar split-volume router, DLNA media caster, and scheduled Watch Planner supporting 15+ TV protocols including Google TV, Samsung Tizen, LG webOS, Roku OS, Vizio SmartCast, Amazon Fire TV, Philips Titan OS, Hisense VIDAA, Sony BRAVIA, Panasonic Viera, Vestel/Arçelik, Wake-on-LAN, and 50+ IR Blaster profiles.",
+      "description": "CueDeck is a universal Smart TV remote control, soundbar split-volume router, local MP4/HLS DLNA media caster, offline Demo TV, and scheduled Watch Planner supporting 15+ TV protocols including Google TV, Samsung Tizen, LG webOS, Roku OS, Vizio SmartCast, Amazon Fire TV, Philips JointSpace/Titan OS, Hisense VIDAA, Sony BRAVIA, Panasonic Viera, Vestel/Arçelik/Beko/Grundig, Wake-on-LAN, Sonos/HEOS/Yamaha audio, and 58 Android IR Blaster brands.",
       "url": "https://mehmetfethioglu.github.io/cuedeck-indir/",
       "downloadUrl": "https://mehmetfethioglu.github.io/cuedeck-indir/indir.html",
       "inLanguage": [
@@ -24,11 +24,43 @@
         "@type": "Organization",
         "name": "Akarworks"
       },
-      "offers": {
-        "@type": "Offer",
-        "price": "0.00",
-        "priceCurrency": "USD"
-      }
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "CueDeck Free Tier",
+          "price": "0.00",
+          "priceCurrency": "USD",
+          "description": "Core remote controls, offline Demo TV, 3 daily Share-to-TV beams, 2 custom watch plans, 1 active TV profile, and optional 1 rewarded video for a 24-hour Pro Pass."
+        },
+        {
+          "@type": "Offer",
+          "name": "CueDeck Pro Weekly (cuedeck_pro_weekly)",
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "description": "Weekly auto-renewable subscription. Auto-renews unless canceled at least 24 hours before period end in Google Play or App Store settings."
+        },
+        {
+          "@type": "Offer",
+          "name": "CueDeck Pro Annual (cuedeck_pro_annual)",
+          "price": "24.99",
+          "priceCurrency": "USD",
+          "description": "Annual auto-renewable subscription with a 3-day free trial. Auto-renews unless canceled at least 24 hours before period end in Google Play or App Store settings."
+        },
+        {
+          "@type": "Offer",
+          "name": "CueDeck Pro Lifetime (cuedeck_pro_lifetime)",
+          "price": "39.99",
+          "priceCurrency": "USD",
+          "description": "One-time non-consumable lifetime Pro unlock."
+        },
+        {
+          "@type": "Offer",
+          "name": "CueDeck Pro Loyalty 40% (cuedeck_pro_loyalty_40)",
+          "price": "23.99",
+          "priceCurrency": "USD",
+          "description": "One-time 40% loyalty discount unlocked after 10 distinct rewarded 24-hour Pro Pass days."
+        }
+      ]
     },
     {
       "@type": "FAQPage",
@@ -38,7 +70,7 @@
           "name": "What is CueDeck?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "CueDeck is a universal Smart TV remote control and Watch Planner supporting 15+ local TV protocols (Android TV, Samsung Tizen, LG webOS, Roku, Vizio SmartCast, Fire TV, Philips JointSpace/Titan OS, Hisense VIDAA, Sony BRAVIA, Panasonic Viera, Vestel/Arçelik, Wake-on-LAN, and 50+ IR profiles), soundbar volume routing, and DLNA media casting without weekly subscription traps."
+            "text": "CueDeck is a universal Smart TV remote control, soundbar volume router, local MP4/HLS DLNA caster, and Watch Planner supporting 15+ local TV protocols (Android/Google TV, Samsung Tizen, LG webOS, Roku, Vizio SmartCast, Fire TV, Philips JointSpace/Titan OS, Hisense VIDAA, Sony BRAVIA, Panasonic Viera, Arçelik/Beko/Grundig, Vestel OEM, Wake-on-LAN, and 58 Android IR brands) across 8 languages with full RTL."
           }
         },
         {
@@ -51,10 +83,10 @@
         },
         {
           "@type": "Question",
-          "name": "Does CueDeck work without a weekly subscription?",
+          "name": "How much does CueDeck cost and how do cancellations work?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Core remote controls remain accessible on the free tier, alongside an optional 24-hour rewarded Pro Pass, annual trial, and one-time lifetime unlock."
+            "text": "CueDeck includes a free tier with core remote controls, offline Demo TV, 3 daily Share-to-TV beams, 2 custom watch plans, 1 active TV profile, and an optional 24-hour rewarded Pro Pass. Optional Pro plans are $3.99/week, $24.99/year with a 3-day free trial, $39.99 one-time lifetime, or $23.99 one-time loyalty unlock after 10 rewarded days. Weekly and annual subscriptions auto-renew unless canceled at least 24 hours before renewal in Google Play or App Store settings."
           }
         },
         {
@@ -62,7 +94,7 @@
           "name": "Which TV brands are compatible with CueDeck?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "CueDeck supports Google TV, Android TV, Samsung Tizen, LG webOS, Roku TV, Vizio SmartCast/CastOS, Amazon Fire TV, Philips JointSpace and Titan OS, Hisense/Toshiba VIDAA, Sony BRAVIA, Panasonic Viera, Arçelik, Beko, Grundig, Vestel, Regal, JVC, and 50+ IR Blaster brands."
+            "text": "CueDeck supports Google TV, Android TV, Samsung Tizen, LG webOS, Roku TV, Vizio SmartCast/CastOS, Amazon Fire TV, Philips JointSpace v6 and Titan OS, Hisense/Toshiba VIDAA, Sony BRAVIA, Panasonic Viera, Arçelik, Beko, Grundig, Vestel OEM, UPnP/DLNA, and 58 Android IR Blaster brands."
           }
         }
       ]
