@@ -36,10 +36,10 @@ CueDeck includes an ephemeral local HTTP media server with randomized token path
 - Share YouTube or streaming links directly into CueDeck to beam immediately or save to the Watch Queue.
 
 ## Transparent Pricing, Trial & Renewal Terms
-- **Free Tier:** Core remote navigation, volume, channel, power keys, offline Demo TV, 3 daily Share-to-TV beams, 2 custom watch plans, 1 active TV profile, and an optional 24-hour Rewarded Pro Pass (1 rewarded video unlocks Pro features for 24 hours).
-- **Optional Pro SKUs:**
+- **Free Tier:** Core remote navigation, volume, channel, power keys, offline Demo TV, TV profiles, optional encrypted Google Drive backup, 3 daily Share-to-TV beams, 2 custom watch plans, and an optional 24-hour Rewarded Pro Pass (1 rewarded video unlocks ad-free Pro features for 24 hours).
+- **Optional Pro SKUs (remove ads and unlock unlimited Share-to-TV beaming & custom watch plans):**
   - `cuedeck_pro_weekly`: **$3.99 / week** (`49,99 ₺ / wk` in Turkey) — auto-renewable subscription.
-  - `cuedeck_pro_annual`: **$24.99 / year** (`249,99 ₺ / yr` in Turkey) — auto-renewable subscription with a **3-day free trial**.
+  - `cuedeck_pro_annual`: **$24.99 / year** (`249,99 ₺ / yr` in Turkey) — auto-renewable subscription with a **3-day free trial** for eligible new subscribers.
   - `cuedeck_pro_lifetime`: **$39.99** (`449,99 ₺` in Turkey) — one-time non-consumable lifetime unlock.
   - `cuedeck_pro_loyalty_40`: **$23.99** (`269,99 ₺` in Turkey) — one-time 40% loyalty discount unlocked after 10 distinct rewarded Pro Pass days.
 - **Auto-Renewal & Cancellation:** Weekly and annual subscriptions automatically renew unless canceled at least 24 hours before the end of the current billing period. Users can manage or cancel subscriptions anytime in Google Play or App Store account settings.
@@ -47,7 +47,7 @@ CueDeck includes an ephemeral local HTTP media server with randomized token path
 
 ## Frequently Asked Questions
 ### How much does CueDeck cost and how do subscriptions work?
-CueDeck offers a free tier (core remote keys, offline Demo TV, 3 daily Share-to-TV beams, 2 custom watch plans, 1 active TV profile, plus an optional 24-hour rewarded Pro Pass). Optional Pro plans are $3.99/week, $24.99/year with a 3-day free trial, $39.99 one-time lifetime, and $23.99 one-time loyalty (after 10 distinct rewarded Pro Pass days). Weekly and annual subscriptions auto-renew unless canceled at least 24 hours before renewal in Google Play or App Store settings.
+CueDeck offers a free tier (core remote keys, offline Demo TV, TV profiles, optional encrypted Google Drive backup, 3 daily Share-to-TV beams, 2 custom watch plans, plus an optional 24-hour rewarded Pro Pass). Optional Pro plans remove ads and unlock unlimited beaming and watch plans: $3.99/week, $24.99/year with a 3-day free trial (eligible new subscribers), $39.99 one-time lifetime, and $23.99 one-time loyalty (after 10 distinct rewarded Pro Pass days). Weekly and annual subscriptions auto-renew unless canceled at least 24 hours before renewal in Google Play or App Store settings.
 
 ### Can CueDeck control my soundbar volume?
 Yes. Split Volume Routing lets volume up, volume down, and mute buttons target Sonos, Denon/Marantz HEOS, Yamaha MusicCast, or IR-controlled soundbars directly.

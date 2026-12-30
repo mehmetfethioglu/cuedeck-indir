@@ -30,7 +30,7 @@
           "name": "CueDeck Free Tier",
           "price": "0.00",
           "priceCurrency": "USD",
-          "description": "Core remote controls, offline Demo TV, 3 daily Share-to-TV beams, 2 custom watch plans, 1 active TV profile, and optional 1 rewarded video for a 24-hour Pro Pass."
+          "description": "Core remote controls, offline Demo TV, TV profiles, optional encrypted Google Drive backup, 3 daily Share-to-TV beams, 2 custom watch plans, and optional 1 rewarded video for a 24-hour Pro Pass."
         },
         {
           "@type": "Offer",
@@ -44,7 +44,7 @@
           "name": "CueDeck Pro Annual (cuedeck_pro_annual)",
           "price": "24.99",
           "priceCurrency": "USD",
-          "description": "Annual auto-renewable subscription with a 3-day free trial. Auto-renews unless canceled at least 24 hours before period end in Google Play or App Store settings."
+          "description": "Annual auto-renewable subscription with a 3-day free trial for eligible new subscribers. Removes ads and unlocks unlimited Share-to-TV beaming and custom watch plans. Auto-renews unless canceled at least 24 hours before period end in Google Play or App Store settings."
         },
         {
           "@type": "Offer",
@@ -86,7 +86,7 @@
           "name": "How much does CueDeck cost and how do cancellations work?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "CueDeck includes a free tier with core remote controls, offline Demo TV, 3 daily Share-to-TV beams, 2 custom watch plans, 1 active TV profile, and an optional 24-hour rewarded Pro Pass. Optional Pro plans are $3.99/week, $24.99/year with a 3-day free trial, $39.99 one-time lifetime, or $23.99 one-time loyalty unlock after 10 rewarded days. Weekly and annual subscriptions auto-renew unless canceled at least 24 hours before renewal in Google Play or App Store settings."
+            "text": "CueDeck includes a free tier with core remote controls, offline Demo TV, TV profiles, optional encrypted Google Drive backup, 3 daily Share-to-TV beams, 2 custom watch plans, and an optional 24-hour rewarded Pro Pass. Optional Pro plans remove ads and unlock unlimited beaming and watch plans: $3.99/week, $24.99/year with a 3-day free trial (eligible new subscribers), $39.99 one-time lifetime, or $23.99 one-time loyalty unlock after 10 rewarded days. Weekly and annual subscriptions auto-renew unless canceled at least 24 hours before renewal in Google Play or App Store settings."
           }
         },
         {
