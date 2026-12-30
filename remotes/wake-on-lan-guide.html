@@ -4,8 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>How to Wake a Turned-Off Smart TV (Wake-on-LAN) — CueDeck</title>
-<meta name="description" content="Most Wi-Fi remote apps cannot turn on a sleeping TV because the television shuts down its control server in standby. CueDeck broadcasts RFC-compliant 102-b">
+<meta name="description" content="Wake turned-off Smart TVs from standby with RFC-compliant 102-byte UDP Wake-on-LAN magic packets and Android IR Blaster fallback in CueDeck.">
 <link rel="canonical" href="https://mehmetfethioglu.github.io/cuedeck-indir/remotes/wake-on-lan-guide.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="How to Wake a Turned-Off Smart TV (Wake-on-LAN) — CueDeck">
+<meta property="og:description" content="Wake turned-off Smart TVs from standby with RFC-compliant 102-byte UDP Wake-on-LAN magic packets and Android IR Blaster fallback in CueDeck.">
+<meta property="og:url" content="https://mehmetfethioglu.github.io/cuedeck-indir/remotes/wake-on-lan-guide.html">
+<meta property="og:image" content="https://mehmetfethioglu.github.io/cuedeck-indir/icon.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="How to Wake a Turned-Off Smart TV (Wake-on-LAN) — CueDeck">
+<meta name="twitter:description" content="Wake turned-off Smart TVs from standby with RFC-compliant 102-byte UDP Wake-on-LAN magic packets and Android IR Blaster fallback in CueDeck.">
+<meta name="twitter:image" content="https://mehmetfethioglu.github.io/cuedeck-indir/icon.png">
 <style>
 :root{--bg:#0E1017;--card:#151824;--border:rgba(255,255,255,.09);--gold:#E6C17A;--mint:#6EE7B7;--text:#F1F5F9;--muted:#94A3B8}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -35,14 +44,14 @@ footer{margin-top:32px;color:var(--muted);font-size:12.5px;border-top:1px solid 
   <a href="index.html">All TV Guides</a>
   <a href="../index.html">Privacy &amp; Support</a>
 </nav>
-<span class="badge">CueDeck v2.4.0 &bull; Local-First &bull; Zero Tracking</span>
+<span class="badge">CueDeck v2.4.0 &bull; Local-First &bull; Private TV Control</span>
 <h1>Wake-on-LAN Smart TV Guide</h1>
 <p class="lead">Most Wi-Fi remote apps cannot turn on a sleeping TV because the television shuts down its control server in standby. CueDeck broadcasts RFC-compliant 102-byte UDP Wake-on-LAN magic packets to your TV's MAC address—and falls back automatically when pressing Power on an offline TV. Android phones with an IR Blaster can also send hardware infrared power signals.</p>
 <div class="grid">
 <div class="card"><h2>Magic Packet</h2><p>102-byte UDP broadcast (port 9 / subnet directed)</p></div><div class="card"><h2>MAC Extraction</h2><p>Auto-detected from SSDP, XML, JSON, mDNS TXT & ADB</p></div><div class="card"><h2>Auto Fallback</h2><p>Power key triggers WoL automatically when TV sleeps</p></div><div class="card"><h2>Zero Wi-Fi Alt</h2><p>50+ IR Blaster brand profiles for older TVs</p></div>
 </div>
 <div class="faq"><h2>Why won't my TV wake over Wi-Fi?</h2><p>Enable Wake-on-LAN / Mobile Power On / Networked Standby in your TV settings. On Samsung and LG TVs wired Ethernet or supported Wi-Fi standby modes must be turned on once.</p></div>
-<a class="cta" href="../indir.html">Download CueDeck (iOS &amp; Android)</a>
+<a class="cta" href="../indir.html?utm_source=seo_remote&amp;utm_medium=web&amp;utm_campaign=wake_on_lan">Download CueDeck (iOS &amp; Android)</a>
 <footer>&copy; 2026 Akarworks &bull; Honest Universal Smart TV Remote &bull; <a style="color:#E6C17A" href="../llms.txt">llms.txt</a></footer>
 </div>
 </body>

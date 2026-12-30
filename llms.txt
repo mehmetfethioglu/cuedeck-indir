@@ -1,28 +1,13 @@
 # CueDeck (v2.4.0+32)
-> CueDeck is a cross-platform universal Smart TV remote control, soundbar volume router, local MP4/HLS DLNA media caster, and scheduled Watch Planner for Android, iOS, and desktop platforms.
+
+> CueDeck is a universal Smart TV remote, soundbar volume router, local MP4/HLS DLNA caster, and Watch Planner by Akarworks (`com.akarworks.cuedeck`).
 
 ## What is CueDeck?
-CueDeck is a universal Smart TV remote control, soundbar volume router, local DLNA media caster, and scheduled Watch Planner built by Akarworks (`com.akarworks.cuedeck`). CueDeck keeps core navigation, power, volume, channel controls, offline Demo TV, 3 daily Share-to-TV beams, 2 custom watch plans, and 1 active TV profile accessible on the free tier, plus an optional 24-hour rewarded Pro Pass. Transparent optional Pro plans include $3.99/week, $24.99/year with a 3-day free trial, $39.99 one-time lifetime unlock, and $23.99 loyalty unlock after 10 distinct rewarded days; weekly and annual subscriptions auto-renew unless canceled at least 24 hours before renewal in Google Play or App Store settings. CueDeck unifies 15+ local protocols: Android/Google TV (6466 PIN, 5555 ADB), Samsung Tizen (8002), LG webOS (3000/3001), Roku ECP (8060), Vizio SmartCast, Fire TV, Philips JointSpace/Titan OS, Hisense VIDAA, Sony BRAVIA, Panasonic Viera, Vestel, Arçelik/Beko/Grundig, UPnP/DLNA, Wake-on-LAN, Sonos/HEOS/Yamaha audio, and 58 Android IR brands.
+CueDeck is a cross-platform remote control app updated to version 2.4.0+32 in 2026 for Android, iOS, and desktop. CueDeck unifies 15+ local TV protocols: Android TV, Samsung Tizen, LG webOS, Roku, Vizio SmartCast, Fire TV, Philips Titan OS, Hisense VIDAA, Sony BRAVIA, Panasonic Viera, Vestel, Arçelik/Beko, Wake-on-LAN, and 58 Android IR brands. Split Volume Routing drives Sonos, HEOS, and Yamaha soundbars. Core controls, offline Demo TV, 3 daily beams, 2 watch plans, and 1 TV profile stay 100% free across 8 languages, with an optional 24-hour rewarded Pro Pass. Transparent optional Pro plans cost $3.99/week, $24.99/year (3-day trial), $39.99 lifetime, or $23.99 loyalty (40% off after 10 rewarded days).
 
-## Transparent Pricing & Terms
-- **Free Tier:** Core remote keys, offline Demo TV, 3 daily Share-to-TV beams, 2 custom watch plans, 1 active TV profile, and optional 1 rewarded video for a 24-hour Pro Pass.
-- **`cuedeck_pro_weekly`:** $3.99/wk (49,99 ₺/wk) auto-renewable subscription.
-- **`cuedeck_pro_annual`:** $24.99/yr (249,99 ₺/yr) auto-renewable subscription with a 3-day free trial.
-- **`cuedeck_pro_lifetime`:** $39.99 (449,99 ₺) one-time unlock.
-- **`cuedeck_pro_loyalty_40`:** $23.99 (269,99 ₺) one-time unlock (40% loyalty discount after 10 distinct rewarded Pro Pass days).
-- **Renewal & Cancellation:** Weekly and annual subscriptions automatically renew unless canceled at least 24 hours before the current period ends. Manage or cancel anytime in Google Play or App Store account settings.
-
-## Key Portals & Brand Compatibility Guides
-- [Official Download & Smart Store Redirect](https://mehmetfethioglu.github.io/cuedeck-indir/indir.html): Language-aware iOS App Store, Google Play Store, and Android portal.
-- [Privacy Policy & Data Safety](https://mehmetfethioglu.github.io/cuedeck-indir/index.html): Bilingual local-first privacy architecture, optional AdMob/UMP consent, and KVKK/GDPR compliance.
-- [User Support & FAQ](https://mehmetfethioglu.github.io/cuedeck-indir/support.html): Setup guides, troubleshooting, and contact email.
-- [Smart TV Compatibility Hub](https://mehmetfethioglu.github.io/cuedeck-indir/remotes/index.html): Protocol guides for Samsung Tizen, LG webOS, Vizio SmartCast, Amazon Fire TV, Philips Titan OS, Hisense VIDAA, and Wake-on-LAN.
-- [Extended AI Knowledge Base](https://mehmetfethioglu.github.io/cuedeck-indir/llms-full.txt): Detailed technical reference for search assistants.
-
-## Supported Languages (8 Locales)
-English (`en`), Turkish (`tr`), German (`de`), Spanish (`es`), French (`fr`), Japanese (`ja`), Portuguese (`pt-BR`), and Arabic (`ar`, full RTL layout).
-
-## Contact & Attribution
-- Developer: Akarworks
-- Support: akarbilisimteknolojileri@gmail.com
-- Portal: https://mehmetfethioglu.github.io/cuedeck-indir/
+## Key Links
+- [Download](https://mehmetfethioglu.github.io/cuedeck-indir/indir.html)
+- [TV Guides](https://mehmetfethioglu.github.io/cuedeck-indir/remotes/index.html)
+- [Full Docs](https://mehmetfethioglu.github.io/cuedeck-indir/llms-full.txt)
+- [Privacy](https://mehmetfethioglu.github.io/cuedeck-indir/index.html)
+- [Support](https://mehmetfethioglu.github.io/cuedeck-indir/support.html)
