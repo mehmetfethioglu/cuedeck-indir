@@ -191,7 +191,7 @@
         .showcase { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--card-border); }
         .showcase-title { font-size: 12.5px; font-weight: 700; color: var(--text-muted); margin-bottom: 10px; }
         .shot-row { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 4px; scroll-snap-type: x mandatory; }
-        .shot-row img { flex: 0 0 auto; width: 116px; height: 251px; object-fit: cover; border-radius: 14px; border: 1px solid var(--card-border); scroll-snap-align: center; background: #0f131d; }
+        .shot-row video, .shot-row img { flex: 0 0 auto; width: 116px; height: 251px; object-fit: cover; border-radius: 14px; border: 1px solid var(--card-border); scroll-snap-align: center; background: #0f131d; }
     </style>
 </head>
 
@@ -232,8 +232,11 @@
         <div id="device-detected" class="device-hint"></div>
 
         <div class="showcase">
-            <div id="showcase-title" class="showcase-title">App Screenshots</div>
+            <div id="showcase-title" class="showcase-title">Preview &amp; Screenshots</div>
             <div class="shot-row">
+                <video autoplay muted loop playsinline preload="metadata" poster="assets/store/01_remote.webp" aria-label="CueDeck silent preview video">
+                    <source src="assets/store/preview_cuedeck.mp4" type="video/mp4">
+                </video>
                 <img src="assets/store/01_remote.webp" alt="CueDeck universal Smart TV remote interface" loading="lazy" width="116" height="251">
                 <img src="assets/store/02_touchpad.webp" alt="CueDeck touchpad cockpit control screen" loading="lazy" width="116" height="251">
                 <img src="assets/store/03_beam.webp" alt="CueDeck Share-to-TV beam screen" loading="lazy" width="116" height="251">
@@ -259,10 +262,10 @@
                     remotes: "TV Brand Compatibility Guides",
                     privacy: "Privacy Policy",
                     support: "Support & FAQ",
-                    iosHint: "Apple (iOS / macOS) detected — App Store / TestFlight recommended.",
+                    iosHint: "Apple (iOS / iPadOS) detected — App Store / TestFlight recommended.",
                     androidHint: "Android device detected — Google Play recommended.",
                     tp: ["15+ TV Protocols", "Soundbar Routing", "Offline Demo TV", "8 Languages & RTL"],
-                    showcase: "App Screenshots"
+                    showcase: "Preview & Screenshots"
                 },
                 tr: {
                     pill: "v2.4.0 • Küresel Sürüm • Yayın Hazırlığında",
@@ -272,10 +275,10 @@
                     remotes: "TV Marka Uyumluluk Rehberleri",
                     privacy: "Gizlilik Politikası",
                     support: "Destek & SSS",
-                    iosHint: "Apple (iOS / macOS) algılandı — App Store / TestFlight öneriliyor.",
+                    iosHint: "Apple (iOS / iPadOS) algılandı — App Store / TestFlight öneriliyor.",
                     androidHint: "Android cihaz algılandı — Google Play öneriliyor.",
                     tp: ["15+ TV Protokolü", "Soundbar Ses", "Çevrimdışı Demo TV", "8 Dil & RTL"],
-                    showcase: "Uygulama Ekran Görüntüleri"
+                    showcase: "Önizleme ve Ekran Görüntüleri"
                 }
             };
 
@@ -283,15 +286,16 @@
             const BASE_IOS = "https://apps.apple.com/app/cuedeck";
             const params = new URLSearchParams(window.location.search);
             const ua = navigator.userAgent || navigator.vendor || window.opera || "";
-            const isApple = /iPad|iPhone|iPod|Macintosh/.test(ua) && !window.MSStream;
+            const isApple = (/iPad|iPhone|iPod/.test(ua) && !window.MSStream) || (/Macintosh/.test(ua) && (navigator.maxTouchPoints || 0) > 1);
             const isAndroid = /android/i.test(ua);
             const utmPairs = [];
             ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"].forEach(function (k) {
                 const v = params.get(k);
-                if (v) utmPairs.push(encodeURIComponent(k) + "=" + encodeURIComponent(v));
+                if (v) utmPairs.push(encodeURIComponent(k) + "=" + encodeURIComponent(v.slice(0, 80)));
             });
             const playUrl = utmPairs.length ? BASE_PLAY + "&referrer=" + encodeURIComponent(utmPairs.join("&")) : BASE_PLAY;
-            const campaign = params.get("utm_campaign") || params.get("utm_source") || "";
+            const rawCampaign = params.get("utm_campaign") || params.get("utm_source") || "";
+            const campaign = rawCampaign.replace(/[^a-zA-Z0-9_.-]/g, "").slice(0, 40);
             const iosUrl = campaign ? BASE_IOS + "?ct=" + encodeURIComponent(campaign) + "&mt=8" : BASE_IOS;
             const btnPlay = document.getElementById("btn-play");
             const btnIos = document.getElementById("btn-ios");
