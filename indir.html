@@ -201,11 +201,29 @@
                 }
             };
 
+            const BASE_PLAY = "https://play.google.com/store/apps/details?id=com.akarworks.cuedeck";
+            const BASE_IOS = "https://apps.apple.com/app/cuedeck";
+            const params = new URLSearchParams(window.location.search);
             const ua = navigator.userAgent || navigator.vendor || window.opera || "";
             const isApple = /iPad|iPhone|iPod|Macintosh/.test(ua) && !window.MSStream;
             const isAndroid = /android/i.test(ua);
+            const utmPairs = [];
+            ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"].forEach(function (k) {
+                const v = params.get(k);
+                if (v) utmPairs.push(encodeURIComponent(k) + "=" + encodeURIComponent(v));
+            });
+            const playUrl = utmPairs.length ? BASE_PLAY + "&referrer=" + encodeURIComponent(utmPairs.join("&")) : BASE_PLAY;
+            const campaign = params.get("utm_campaign") || params.get("utm_source") || "";
+            const iosUrl = campaign ? BASE_IOS + "?ct=" + encodeURIComponent(campaign) + "&mt=8" : BASE_IOS;
             const btnPlay = document.getElementById("btn-play");
             const btnIos = document.getElementById("btn-ios");
+            btnPlay.href = playUrl;
+            btnIos.href = iosUrl;
+
+            if (params.get("go") === "store" || params.get("redirect") === "1") {
+                window.location.replace(isApple ? iosUrl : playUrl);
+                return;
+            }
 
             if (isApple) {
                 btnIos.classList.remove("secondary");
